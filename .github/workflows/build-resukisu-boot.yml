@@ -9,7 +9,7 @@ name: Build ReSukiSU boot.img (xpeng)
       update_resukisu:
         description: "Update ReSukiSU submodule to latest main"
         required: false
-        default: true
+        default: false
         type: boolean
 
 permissions:
@@ -21,7 +21,7 @@ concurrency:
 
 env:
   KERNEL_REPO: https://github.com/LuoJuly/android_kernel_motorola_sm7325.git
-  KERNEL_BRANCH: lineage-24.0-ReSukiSU
+  KERNEL_BRANCH: lineage-24.0-SUSFS
 
 jobs:
   build:
